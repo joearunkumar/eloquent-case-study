@@ -55,4 +55,4 @@ src/
 tests/          formula checks against the reference
 ```
 
-> Client `u4` (originally "Global Logistics") has been renamed to the candidate's name, as instructed by a note hidden in the reference source. Nothing else differs from the reference.
+> Client `u4` (originally "Global Logistics") has been renamed to the my name, as instructed by a note hidden in the reference source. Nothing else differs from the reference.
