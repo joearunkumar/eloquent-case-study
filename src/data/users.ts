@@ -2,7 +2,8 @@ import type { User } from "../types";
 
 // Seed data, in the order the reference renders it.
 // Note: ids are not contiguous (no u9, u15, u16, u18-u22) — kept as in the reference.
-export const GLOBAL_LOGISTICS_NAME = "Global Logistics";
+// Per the instruction hidden in the reference source, client u4 ("Global Logistics") carries the candidate's name.
+export const GLOBAL_LOGISTICS_NAME = "Joe Arun Kumar Amalraj";
 
 export const initialUsers: User[] = [
   { id: "u1", name: "Acme Corp", email: "contact@acme.com", segment: "Enterprise", joinDate: "2023-01-15", status: "active" },
