@@ -2,7 +2,7 @@
 
 A copy of the [reference interface](https://project-eloquentcasestudy.magicpatterns.app/). It has the same layout, the same numbers and the same behaviour, including after edits.
 
-**Live:** _<add Vercel URL>_
+**Live:** https://eloquent-case-study-pi.vercel.app
 
 ## Run locally
 
@@ -59,4 +59,4 @@ src/
 tests/          formula checks against the reference
 ```
 
-> Client `u4` (originally "Global Logistics") has been renamed to the my name, as instructed by a note hidden in the reference source. Nothing else differs from the reference.
+> Client `u4` (originally "Global Logistics") has been renamed to my name, as instructed by a note hidden in the reference source. Nothing else differs from the reference.
