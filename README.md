@@ -43,6 +43,10 @@ The formulas live in `src/lib/metrics.ts`. `tests/metrics.test.ts` checks them a
 - State is in memory, so a full page reload resets it, as in the reference.
 - Every row opens a detail page, as in the reference. The brief only requires the first five.
 
+## Fidelity check
+
+Both sites were compared in the same Chrome window at the same viewport. For every visible element, a script recorded position, size, text, form value and 19 computed styles, then hashed the result. It covered 12 states: dashboard pages 1 and 2, detail view, edit mode, edited drafts, saving, after save, reopened detail, cancel, back without saving, a second client, and a segment change. **Every state matched the reference exactly** (the `u4` name was swapped back for the comparison). The spinner's rotation was excluded because it depends on timing.
+
 ## Structure
 
 ```
